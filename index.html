@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مخبز حكاية | عيش طازة وحلويات بيتي</title>
+<meta name="description" content="مخبز حكاية: عيش بلدي طازة كل ساعة، فينو، كرواسون، وحلويات بيتي. اطلب على واتساب والتوصيل داخل المدينة.">
+<meta name="theme-color" content="#4a2c17">
+<style>
+:root{
+  --cream:#fff9f2; --card:#ffffff; --ink:#2c1a0e; --muted:#6b5546;
+  --brown:#4a2c17; --accent:#c8621f; --gold:#e0a106; --line:#ecdcc9;
+  --radius:18px; --shadow:0 10px 30px rgba(74,44,23,.08);
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--cream); color:var(--ink);
+  font-family:"Segoe UI","Noto Kufi Arabic",Tahoma,Arial,sans-serif;
+  line-height:1.75; font-size:16px; -webkit-text-size-adjust:100%;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 18px}
+.demo-bar{
+  background:#2c1a0e;color:#ffe9cf;font-size:13px;text-align:center;padding:8px 14px;
+  letter-spacing:.2px;
+}
+.demo-bar strong{color:#ffc772}
+header.site{
+  position:sticky;top:0;z-index:20;background:rgba(255,249,242,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:14px;justify-content:space-between;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--brown)}
+.brand .mark{width:42px;height:42px;flex:0 0 42px}
+.nav ul{display:none;list-style:none;gap:22px;margin:0;padding:0;font-size:15px}
+.nav ul a{padding:6px 2px;border-bottom:2px solid transparent}
+.nav ul a:hover{border-color:var(--gold)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px;
+  border:2px solid transparent;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 18px rgba(200,98,31,.28)}
+.btn-primary:hover{box-shadow:0 10px 24px rgba(200,98,31,.36)}
+.btn-ghost{background:transparent;color:var(--brown);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--gold)}
+.btn-small{padding:9px 16px;font-size:14px}
+.hero{padding:34px 0 26px}
+.hero-grid{display:grid;gap:26px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  color:var(--brown);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;
+}
+h1{font-size:clamp(28px,6vw,46px);line-height:1.25;margin:14px 0 12px;color:var(--brown);letter-spacing:-.3px}
+h1 span{color:var(--accent)}
+.lead{font-size:clamp(16px,2.4vw,18px);color:var(--muted);margin:0 0 20px;max-width:46ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px}
+.hero-art{
+  background:linear-gradient(160deg,#fff 0%,#fdeede 100%);border:1px solid var(--line);
+  border-radius:24px;padding:22px;box-shadow:var(--shadow);
+}
+.trust{
+  display:grid;gap:10px;grid-template-columns:repeat(3,1fr);margin-top:22px;
+  text-align:center;font-size:13px;color:var(--muted);
+}
+.trust b{display:block;color:var(--brown);font-size:18px}
+section{padding:38px 0}
+.section-head{max-width:52ch;margin-bottom:22px}
+h2{font-size:clamp(22px,4vw,32px);color:var(--brown);margin:0 0 8px;line-height:1.3}
+.section-head p{margin:0;color:var(--muted)}
+.grid{display:grid;gap:16px}
+.cards{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;
+}
+.card h3{margin:0;font-size:17px;color:var(--brown)}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.price{margin-top:auto;font-weight:800;color:var(--accent)}
+.thumb{height:92px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:#fdf2e3}
+.feature{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.feature .ico{flex:0 0 44px;width:44px;height:44px;border-radius:12px;background:#fdf2e3;display:flex;align-items:center;justify-content:center}
+.feature h3{margin:0 0 2px;font-size:16px;color:var(--brown)}
+.feature p{margin:0;color:var(--muted);font-size:14px}
+.story{background:#fff;border-block:1px solid var(--line)}
+.story-grid{display:grid;gap:22px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.stat{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.stat b{display:block;font-size:24px;color:var(--accent)}
+.stat span{font-size:13px;color:var(--muted)}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.quote p{margin:0 0 10px;font-size:15px}
+.who{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--muted)}
+.avatar{width:34px;height:34px;border-radius:50%;background:#f1dcc2;color:var(--brown);display:flex;align-items:center;justify-content:center;font-weight:800}
+.band{
+  background:linear-gradient(120deg,#4a2c17,#7a3f16);color:#fff;border-radius:24px;
+  padding:28px;display:grid;gap:16px;align-items:center;box-shadow:var(--shadow);
+}
+.band h2{color:#fff;margin:0 0 6px}
+.band p{margin:0;color:#ffd9b8}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:700;color:var(--brown);list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"+";float:left;color:var(--accent);font-weight:800}
+details[open] summary::before{content:"−"}
+details p{margin:10px 0 0;color:var(--muted);font-size:14.5px}
+.contact-grid{display:grid;gap:18px}
+.info-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.info-list li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.info-list .k{color:var(--muted);font-size:13px;display:block}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);display:grid;gap:12px}
+label{font-size:13.5px;font-weight:700;color:var(--brown)}
+input,select,textarea{
+  width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:15px;background:#fffdfa;color:var(--ink);
+}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.hint{font-size:12.5px;color:var(--muted);margin:0}
+footer.site{background:#2c1a0e;color:#f3e2d0;padding:26px 0;margin-top:20px;font-size:14px}
+footer.site a{color:#ffc772}
+.foot-grid{display:grid;gap:14px}
+.foot-note{border-top:1px solid #4a3527;padding-top:14px;font-size:12.5px;color:#c9b5a3}
+.nav-strip{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 10px;margin:0;list-style:none}
+.nav-strip a{white-space:nowrap;font-size:14px;color:var(--brown);background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:999px}
+@media(min-width:760px){
+  .nav ul{display:flex}
+  .nav-strip{display:none}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:36px}
+  .story-grid{grid-template-columns:1.2fr .8fr;align-items:center;gap:36px}
+  .contact-grid{grid-template-columns:1fr 1fr;gap:26px}
+  .band{grid-template-columns:1fr auto;padding:34px}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr;align-items:start}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  section{padding:48px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">نموذج تجريبي لصفحة هبوط — الأسماء والأرقام والأسعار وهمية <strong>·</strong> الصفحة من إعداد محمد أحمد</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="مخبز حكاية">
+      <svg class="mark" viewBox="0 0 48 48" role="img" aria-label="شعار مخبز حكاية">
+        <circle cx="24" cy="24" r="23" fill="#fdf2e3" stroke="#e0a106" stroke-width="2"/>
+        <path d="M12 28c0-7 5-12 12-12s12 5 12 12c0 2-1.6 3.5-3.6 3.5H15.6C13.6 31.5 12 30 12 28Z" fill="#c8621f"/>
+        <path d="M17 22c1.6 1.6 3.4 2.4 5.4 2.4M23 20.5c1.4 1.4 3 2 4.8 2" stroke="#fff3e2" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <path d="M16 35h16" stroke="#4a2c17" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      مخبز حكاية
+    </a>
+    <nav aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="#menu">المنيو</a></li>
+        <li><a href="#why">ليه إحنا</a></li>
+        <li><a href="#story">حكايتنا</a></li>
+        <li><a href="#faq">أسئلة شائعة</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary btn-small" href="#contact">اطلب دلوقتي</a>
+  </div>
+  <div class="wrap">
+    <ul class="nav-strip" aria-label="روابط سريعة">
+      <li><a href="#menu">المنيو</a></li>
+      <li><a href="#why">ليه إحنا</a></li>
+      <li><a href="#story">حكايتنا</a></li>
+      <li><a href="#faq">أسئلة شائعة</a></li>
+      <li><a href="#contact">تواصل</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-7 1 1 2 2 3 3Z" fill="#c8621f"/></svg> طازة من الفرن كل ساعة</span>
+        <h1>عيش بلدي وحلويات بيتي <span>على أصولها</span></h1>
+        <p class="lead">بنعجن كل يوم الصبح بمكونات بسيطة، ونخبز على دفعات صغيرة عشان اللي يوصلك يكون سخن. اطلب على واتساب والتوصيل داخل المدينة في أقل من ساعة.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact">اطلب على واتساب</a>
+          <a class="btn btn-ghost" href="#menu">شوف المنيو والأسعار</a>
+        </div>
+        <div class="trust">
+          <div><b>١٥</b>سنة في نفس المكان</div>
+          <div><b>٤٥ دقيقة</b>متوسط التوصيل</div>
+          <div><b>٤.٨/٥</b>تقييم العملاء</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 420 300" role="img" aria-label="رسم توضيحي لرغيف عيش وحلويات على طاولة خشب">
+          <rect x="0" y="0" width="420" height="300" rx="18" fill="#fff"/>
+          <rect x="0" y="210" width="420" height="90" rx="18" fill="#f3dfc4"/>
+          <ellipse cx="150" cy="205" rx="95" ry="26" fill="#e8cba4"/>
+          <path d="M70 196c0-34 36-56 80-56s80 22 80 56c0 9-8 15-18 15H88c-10 0-18-6-18-15Z" fill="#c8621f"/>
+          <path d="M96 172c10 9 22 13 36 13M140 158c9 8 19 12 31 12" stroke="#ffe4c9" stroke-width="6" stroke-linecap="round" fill="none"/>
+          <circle cx="292" cy="182" r="44" fill="#f6d9a8"/>
+          <path d="M292 138a44 44 0 0 1 0 88 30 44 0 0 0 0-88Z" fill="#e0a106"/>
+          <path d="M120 120c-8-12 8-18 0-30M150 126c-8-12 8-18 0-30M180 120c-8-12 8-18 0-30" stroke="#e8cba4" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <rect x="52" y="60" width="120" height="12" rx="6" fill="#f1dcc2"/>
+          <rect x="52" y="84" width="86" height="12" rx="6" fill="#f6e7d3"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>المنيو</h2>
+        <p>أسعار النموذج بالجنيه، وكل الأصناف متاحة يوميًا من ٦ الصبح لحد ١١ بالليل.</p>
+      </div>
+      <div class="grid cards">
+        <article class="card">
+          <div class="thumb" aria-hidden="true"><svg width="52" height="52" viewBox="0 0 52 52"><ellipse cx="26" cy="30" rx="20" ry="12" fill="#c8621f"/><path d="M12 26c4 4 9 6 14 6s10-2 14-6" stroke="#ffe4c9" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+          <h3>عيش بلدي</h3>
+          <p>خبز على الحجر، طازة كل ساعة.</p>
+          <span class="price">٥ جنيه للرغيف</span>
+        </article>
+        <article class="card">
+          <div class="thumb" aria-hidden="true"><svg width="52" height="52" viewBox="0 0 52 52"><rect x="12" y="18" width="28" height="18" rx="9" fill="#e0a106"/><path d="M18 24h16" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></div>
+          <h3>فينو</h3>
+          <p>طري من جوه ومقرمش من بره.</p>
+          <span class="price">٣ جنيه للرغيف</span>
+        </article>
+        <article class="card">
+          <div class="thumb" aria-hidden="true"><svg width="52" height="52" viewBox="0 0 52 52"><path d="M14 34c0-10 5-16 12-16s12 6 12 16c0 3-2 5-5 5H19c-3 0-5-2-5-5Z" fill="#c98a3f"/><path d="M20 24c3 3 7 4 11 3" stroke="#fff3e2" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+          <h3>كرواسون شوكولاتة</h3>
+          <p>طبقات زبدة وحشوة شوكولاتة.</p>
+          <span class="price">٢٢ جنيه</span>
+        </article>
+        <article class="card">
+          <div class="thumb" aria-hidden="true"><svg width="52" height="52" viewBox="0 0 52 52"><path d="M16 32h20l-3 8H19Z" fill="#e0a106"/><path d="M18 32c0-8 3-13 8-13s8 5 8 13Z" fill="#f6d9a8"/></svg></div>
+          <h3>كيكة عسل</h3>
+          <p>قطعة سخنة مع شاي، حكاية تانية.</p>
+          <span class="price">٣٥ جنيه للقطعة</span>
+        </article>
+        <article class="card">
+          <div class="thumb" aria-hidden="true"><svg width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="28" r="12" fill="#e8cba4"/><circle cx="22" cy="25" r="2" fill="#4a2c17"/><circle cx="30" cy="25" r="2" fill="#4a2c17"/><circle cx="26" cy="32" r="2" fill="#4a2c17"/></svg></div>
+          <h3>بسكوت ناعم</h3>
+          <p>نص كيلو، بيدي بيتي.</p>
+          <span class="price">٦٠ جنيه</span>
+        </article>
+        <article class="card">
+          <div class="thumb" aria-hidden="true"><svg width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="16" fill="#f2c76b"/><path d="M18 26h16M26 18v16" stroke="#c8621f" stroke-width="4" stroke-linecap="round"/></svg></div>
+          <h3>بيتزا صغيرة</h3>
+          <p>عجينة المخبز بجبنة وريحان.</p>
+          <span class="price">٤٥ جنيه</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>ليه الناس بترجع تاني</h2>
+        <p>ثلاث حاجات بنحافظ عليها كل يوم، مش بس في الافتتاح.</p>
+      </div>
+      <div class="grid cards">
+        <div class="feature">
+          <span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 3v18M5 8h14" stroke="#c8621f" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <div><h3>مكونات بسيطة</h3><p>دقيق ومية وخميرة وملح. مفيش محسنات ولا مواد حافظة.</p></div>
+        </div>
+        <div class="feature">
+          <span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke="#c8621f" stroke-width="2" fill="none"/><path d="M12 7v5l3 2" stroke="#c8621f" stroke-width="2" stroke-linecap="round" fill="none"/></svg></span>
+          <div><h3>خبز على دفعات</h3><p>بنخبز كل ساعة، فاللي بيوصلك مش من إمبارح.</p></div>
+        </div>
+        <div class="feature">
+          <span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 7h11v8H4z" stroke="#c8621f" stroke-width="2" fill="none"/><path d="M15 10h3l2 3v2h-5z" stroke="#c8621f" stroke-width="2" fill="none"/><circle cx="8" cy="17" r="2" fill="#c8621f"/><circle cx="17" cy="17" r="2" fill="#c8621f"/></svg></span>
+          <div><h3>توصيل في نفس اليوم</h3><p>طلبات لحد ١٠ بالليل، والتوصيل ٤٥ دقيقة في المتوسط.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap story-grid">
+      <div>
+        <h2>بدأنا بفرن واحد</h2>
+        <p style="color:var(--muted);margin:0 0 14px">سنة ٢٠١٠ فتحنا فرن صغير في آخر الشارع، بعشرة أصناف بس. النهارده بقينا بنخبز لعشرات البيوت كل يوم، وبنفس الطريقة: دفعات صغيرة، وإيد بتعجن.</p>
+        <p style="color:var(--muted);margin:0">مش بنكبر على حساب الطعم. لو الدفعة طلعت مش زي امبارح، مش بتنزل للبيع.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>١٥</b><span>سنة خبرة</span></div>
+        <div class="stat"><b>٢٤</b><span>صنف في المنيو</span></div>
+        <div class="stat"><b>٤٥ د</b><span>متوسط التوصيل</span></div>
+        <div class="stat"><b>٤.٨</b><span>تقييم العملاء</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><h2>آراء العملاء</h2><p>ثلاث تعليقات من زباين دائمين (نموذج).</p></div>
+      <div class="grid cards">
+        <blockquote class="quote">
+          <p>«الفينو بيرجعني لطعم المخبز اللي كنا بنشتري منه زمان. بقيت بطلب كل خميس.»</p>
+          <div class="who"><span class="avatar">م</span> منى ع. — عميلة من ٢٠٢١</div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>«طلبت ٤٠ رغيف لعزومة، وصلوا في الوقت وسخنين. اتصلوا بيا يأكدوا الطلب قبلها.»</p>
+          <div class="who"><span class="avatar">أ</span> أحمد س. — طلب عائلي</div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>«كيكة العسل أحسن حاجة جربتها في المدينة. سعرها معقول بالنسبة للحجم.»</p>
+          <div class="who"><span class="avatar">ن</span> نور ه. — عميلة جديدة</div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>عرض النموذج: ١٠٪ على أول طلب</h2>
+          <p>اكتب كود <b>حكاية١٠</b> في رسالة الواتساب. العرض للطلبات فوق ١٥٠ جنيه.</p>
+        </div>
+        <a class="btn btn-primary" href="#contact">اطلب بالكود</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head"><h2>أسئلة شائعة</h2><p>أكتر أربع أسئلة بتوصلنا كل يوم.</p></div>
+      <details open>
+        <summary>بتوصلوا لحد فين؟</summary>
+        <p>داخل المدينة ومناطق محددة حواليها. لو عنوانك بعيد، ابعتلنا على واتساب وهنقولك التكلفة قبل التأكيد.</p>
+      </details>
+      <details>
+        <summary>إيه مواعيد العمل؟</summary>
+        <p>يوميًا من ٦ الصبح لـ ١١ بالليل، وآخر موعد لاستلام طلبات التوصيل ١٠ بالليل.</p>
+      </details>
+      <details>
+        <summary>بتاخدوا طلبات كبيرة للمناسبات؟</summary>
+        <p>أيوه، بشرط الحجز قبلها بيومين على الأقل، وعربون ٣٠٪ لتثبيت الطلب.</p>
+      </details>
+      <details>
+        <summary>الدفع إزاي؟</summary>
+        <p>كاش عند الاستلام أو تحويل على المحفظة. الطلبات الكبيرة بعربون مقدم.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><h2>اطلب أو اسأل</h2><p>ابعتلنا الطلب أو استفسارك، وبنرد في أقل من نص ساعة في مواعيد العمل.</p></div>
+      <div class="contact-grid">
+        <div>
+          <ul class="info-list">
+            <li>
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z" stroke="#c8621f" stroke-width="2" fill="none"/><path d="M4 7l8 6 8-6" stroke="#c8621f" stroke-width="2" fill="none"/></svg>
+              <div><span class="k">واتساب</span><a href="https://wa.me/201000000000" dir="ltr">0100 000 0000</a></div>
+            </li>
+            <li>
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z" stroke="#c8621f" stroke-width="2" fill="none"/><circle cx="12" cy="10" r="2.5" stroke="#c8621f" stroke-width="2" fill="none"/></svg>
+              <div><span class="k">العنوان</span>شارع النموذج ١٢، أمام الحديقة (عنوان وهمي)</div>
+            </li>
+            <li>
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#c8621f" stroke-width="2" fill="none"/><path d="M12 7v5l3 2" stroke="#c8621f" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+              <div><span class="k">المواعيد</span>يوميًا ٦ ص — ١١ م</div>
+            </li>
+          </ul>
+          <p class="hint" style="margin-top:14px">الخريطة مش محتاجة صورة: لينك الموقع على خرائط جوجل بيتحط هنا في النسخة الحقيقية.</p>
+        </div>
+
+        <form action="#" method="post" onsubmit="return false">
+          <div>
+            <label for="name">الاسم</label>
+            <input id="name" name="name" type="text" placeholder="اسمك" autocomplete="name">
+          </div>
+          <div>
+            <label for="phone">رقم الموبايل</label>
+            <input id="phone" name="phone" type="tel" placeholder="01xxxxxxxxx" inputmode="tel" autocomplete="tel">
+          </div>
+          <div>
+            <label for="order">الطلب</label>
+            <textarea id="order" name="order" rows="3" placeholder="مثال: ١٠ رغيف بلدي + كرواسون ٤ قطع"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">ابعت الطلب</button>
+          <p class="hint">ده نموذج توضيحي، مش بيبعت حاجة فعلية. في النسخة الحقيقية بيتوصل على واتساب أو إيميل.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="brand" style="color:#ffc772">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" fill="#3b2414" stroke="#e0a106" stroke-width="2"/>
+          <path d="M12 28c0-7 5-12 12-12s12 5 12 12c0 2-1.6 3.5-3.6 3.5H15.6C13.6 31.5 12 30 12 28Z" fill="#e0a106"/>
+        </svg>
+        مخبز حكاية
+      </div>
+      <p style="color:#c9b5a3;margin:10px 0 0">عيش وحلويات بيتي، مخبوزة على دفعات صغيرة كل يوم.</p>
+    </div>
+    <div>
+      <b>روابط</b>
+      <p style="margin:8px 0 0"><a href="#menu">المنيو</a><br><a href="#faq">أسئلة شائعة</a><br><a href="#contact">تواصل معنا</a></p>
+    </div>
+    <div>
+      <b>تواصل</b>
+      <p style="margin:8px 0 0">واتساب: <a href="https://wa.me/201000000000" dir="ltr">0100 000 0000</a><br>يوميًا ٦ ص — ١١ م</p>
+    </div>
+  </div>
+  <div class="wrap foot-note">صفحة نموذجية أعدها محمد أحمد لعرض القدرة على تنفيذ صفحات هبوط للمشاريع الصغيرة. الأسماء والأرقام والأسعار وهمية، والصور رسومات SVG داخل الصفحة عشان تفتح بسرعة من غير صور خارجية.</div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    var t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+</script>
+</body>
+</html>
